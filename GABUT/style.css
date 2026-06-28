@@ -1,0 +1,251 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Patrick Hand', cursive;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    overflow:hidden;
+
+    /* Background Grid Pink */
+    background-color:#ffe6e6;
+    background-image:
+    linear-gradient(#ffffff90 1px, transparent 1px),
+    linear-gradient(90deg,#ffffff90 1px, transparent 1px);
+
+    background-size:35px 35px;
+}
+
+.background{
+    width:100%;
+    height:100%;
+    position:relative;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.login-box{
+
+    width:350px;
+
+    background:#fff7f4;
+
+    border:4px solid #d39b73;
+
+    border-radius:20px;
+
+    padding:30px;
+
+    text-align:center;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.2);
+
+    animation:muncul .8s;
+}
+
+.login-box h1{
+
+    color:#ff5d8f;
+
+    margin-bottom:15px;
+
+    font-size:35px;
+}
+
+.login-box p{
+
+    color:#555;
+
+    margin-bottom:20px;
+
+    font-size:22px;
+}
+
+input{
+
+    width:100%;
+
+    padding:14px;
+
+    margin:10px 0;
+
+    border-radius:12px;
+
+    border:2px solid #ffb6c1;
+
+    outline:none;
+
+    font-size:18px;
+
+    transition:.3s;
+}
+
+input:focus{
+
+    border-color:#ff5d8f;
+
+    transform:scale(1.03);
+
+}
+
+button{
+
+    width:100%;
+
+    margin-top:20px;
+
+    padding:14px;
+
+    border:none;
+
+    border-radius:15px;
+
+    background:#ff77aa;
+
+    color:white;
+
+    font-size:22px;
+
+    cursor:pointer;
+
+    transition:.3s;
+}
+
+button:hover{
+
+    background:#ff4f93;
+
+    transform:scale(1.05);
+
+}
+
+#error{
+
+    margin-top:15px;
+
+    color:red;
+
+    font-size:18px;
+}
+
+/* Dekorasi */
+
+.star,
+.heart,
+.flower{
+
+    position:absolute;
+
+    font-size:35px;
+
+    animation:melayang 5s infinite;
+}
+
+.s1{
+
+    top:50px;
+    left:60px;
+
+}
+
+.s2{
+
+    right:70px;
+    top:180px;
+
+}
+
+.h1{
+
+    left:90px;
+    bottom:80px;
+
+}
+
+.h2{
+
+    right:100px;
+    bottom:120px;
+
+}
+
+.flower{
+
+    left:140px;
+    top:150px;
+
+}
+
+/* Animasi */
+
+@keyframes muncul{
+
+    from{
+
+        opacity:0;
+
+        transform:scale(.7);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:scale(1);
+
+    }
+
+}
+
+@keyframes melayang{
+
+    0%{
+
+        transform:translateY(0px);
+
+    }
+
+    50%{
+
+        transform:translateY(-15px);
+
+    }
+
+    100%{
+
+        transform:translateY(0px);
+
+    }
+
+}
+
+/* Responsive */
+
+@media(max-width:500px){
+
+.login-box{
+
+    width:90%;
+}
+
+.login-box h1{
+
+    font-size:28px;
+
+}
+
+.login-box p{
+
+    font-size:18px;
+
+}
+
+}
